@@ -4,6 +4,8 @@ A frontend-only web app that helps a shopper plan a weekly grocery budget, build
 
 React 19, TypeScript, Vite and plain CSS. Tested with Vitest, Testing Library and Playwright.
 
+**Live app:** https://amirmehrabi01-source.github.io/smart-grocery-budget-planner/ (works in desktop and mobile browsers; saved data stays in each browser)
+
 ![Desktop view](docs/screenshots/desktop-1-products.png)
 
 ## Features
